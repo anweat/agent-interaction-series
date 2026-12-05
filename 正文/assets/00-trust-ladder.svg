@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="720pt" height="446.4pt" viewBox="0 0 720 446.4" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-05T11:24:45.152203</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.9.4, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 446.4 
+L 720 446.4 
+L 720 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 24.768 399.782613 
+L 232.128 399.782613 
+L 232.128 353.674453 
+L 24.768 353.674453 
+z
+" clip-path="url(#pc3d073d269)" style="fill: #f4f6f8; stroke: #2b3a4a; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 46.8864 344.891947 
+L 254.2464 344.891947 
+L 254.2464 298.783787 
+L 46.8864 298.783787 
+z
+" clip-path="url(#pc3d073d269)" style="fill: #f4f6f8; stroke: #2b3a4a; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 69.0048 290.00128 
+L 276.3648 290.00128 
+L 276.3648 243.89312 
+L 69.0048 243.89312 
+z
+" clip-path="url(#pc3d073d269)" style="fill: #f4f6f8; stroke: #2b3a4a; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 91.1232 235.110613 
+L 298.4832 235.110613 
+L 298.4832 189.002453 
+L 91.1232 189.002453 
+z
+" clip-path="url(#pc3d073d269)" style="fill: #f4f6f8; stroke: #2b3a4a; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 113.2416 180.219947 
+L 320.6016 180.219947 
+L 320.6016 134.111787 
+L 113.2416 134.111787 
+z
+" clip-path="url(#pc3d073d269)" style="fill: #f4f6f8; stroke: #2b3a4a; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 135.36 125.32928 
+L 342.72 125.32928 
+L 342.72 79.22112 
+L 135.36 79.22112 
+z
+" clip-path="url(#pc3d073d269)" style="fill: #f4f6f8; stroke: #2b3a4a; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 674.496 391.199146 
+Q 674.496 234.016194 674.496 79.516524 
+" clip-path="url(#pc3d073d269)" style="fill: none; stroke: #1b8a6b; stroke-width: 2.4; stroke-linecap: round"/>
+    <path d="M 670.096 88.316524 
+L 674.496 79.516524 
+L 678.896 88.316524 
+z
+" clip-path="url(#pc3d073d269)" style="fill: #1b8a6b; stroke: #1b8a6b; stroke-width: 2.4; stroke-linecap: round"/>
+   </g>
+   <g id="text_1">
+    <text style="fill: #2b3a4a; font: 700 20px 'STHeiti', 'DejaVu Sans', sans-serif; text-anchor: start" x="35.136" y="383.347283" transform="rotate(-0 35.136 383.347283)">0</text>
+   </g>
+   <g id="text_2">
+    <text style="fill: #2b3a4a; font: 700 12px 'STHeiti', 'DejaVu Sans', sans-serif; text-anchor: start" x="66.24" y="380.699783" transform="rotate(-0 66.24 380.699783)">模型自己</text>
+   </g>
+   <g id="text_3">
+    <text style="fill: #d9534f; font: 10px 'STHeiti', 'DejaVu Sans', sans-serif; text-anchor: start" x="245.952" y="370.188057" transform="rotate(-0 245.952 370.188057)">失效：没有外部反馈时，自我纠错没用</text>
+   </g>
+   <g id="text_4">
+    <text style="fill: #1b8a6b; font: 10px 'STHeiti', 'DejaVu Sans', sans-serif; text-anchor: start" x="245.952" y="389.983072" transform="rotate(-0 245.952 389.983072)">对策：接外部反馈，模型缺口用装置补  （第 9 篇）</text>
+   </g>
+   <g id="text_5">
+    <text style="fill: #2b3a4a; font: 700 20px 'STHeiti', 'DejaVu Sans', sans-serif; text-anchor: start" x="57.2544" y="328.456617" transform="rotate(-0 57.2544 328.456617)">1</text>
+   </g>
+   <g id="text_6">
+    <text style="fill: #2b3a4a; font: 700 12px 'STHeiti', 'DejaVu Sans', sans-serif; text-anchor: start" x="88.3584" y="325.809117" transform="rotate(-0 88.3584 325.809117)">直接观测到的东西</text>
+   </g>
+   <g id="text_7">
+    <text style="fill: #d9534f; font: 10px 'STHeiti', 'DejaVu Sans', sans-serif; text-anchor: start" x="268.0704" y="315.29739" transform="rotate(-0 268.0704 315.29739)">失效：读错、看漏</text>
+   </g>
+   <g id="text_8">
+    <text style="fill: #1b8a6b; font: 10px 'STHeiti', 'DejaVu Sans', sans-serif; text-anchor: start" x="268.0704" y="335.117405" transform="rotate(-0 268.0704 335.117405)">对策：先修表示：序列化、裁剪、给元素 id  （第 1、2 篇）</text>
+   </g>
+   <g id="text_9">
+    <text style="fill: #2b3a4a; font: 700 20px 'STHeiti', 'DejaVu Sans', sans-serif; text-anchor: start" x="79.3728" y="273.56595" transform="rotate(-0 79.3728 273.56595)">2</text>
+   </g>
+   <g id="text_10">
+    <text style="fill: #2b3a4a; font: 700 12px 'STHeiti', 'DejaVu Sans', sans-serif; text-anchor: start" x="110.4768" y="270.91845" transform="rotate(-0 110.4768 270.91845)">读进来的内容</text>
+   </g>
+   <g id="text_11">
+    <text style="fill: #d9534f; font: 10px 'STHeiti', 'DejaVu Sans', sans-serif; text-anchor: start" x="290.1888" y="260.431724" transform="rotate(-0 290.1888 260.431724)">失效：数据被当成指令执行；污染结论</text>
+   </g>
+   <g id="text_12">
+    <text style="fill: #1b8a6b; font: 10px 'STHeiti', 'DejaVu Sans', sans-serif; text-anchor: start" x="290.1888" y="280.247051" transform="rotate(-0 290.1888 280.247051)">对策：安全写在执行层，读和做分会话  （第 5、6、11、13 篇）</text>
+   </g>
+   <g id="text_13">
+    <text style="fill: #2b3a4a; font: 700 20px 'STHeiti', 'DejaVu Sans', sans-serif; text-anchor: start" x="101.4912" y="218.675283" transform="rotate(-0 101.4912 218.675283)">3</text>
+   </g>
+   <g id="text_14">
+    <text style="fill: #2b3a4a; font: 700 12px 'STHeiti', 'DejaVu Sans', sans-serif; text-anchor: start" x="132.5952" y="216.027783" transform="rotate(-0 132.5952 216.027783)">判定器</text>
+   </g>
+   <g id="text_15">
+    <text style="fill: #d9534f; font: 10px 'STHeiti', 'DejaVu Sans', sans-serif; text-anchor: start" x="312.3072" y="205.516057" transform="rotate(-0 312.3072 205.516057)">失效：便宜的判定器不可靠，会被钻空子</text>
+   </g>
+   <g id="text_16">
+    <text style="fill: #1b8a6b; font: 10px 'STHeiti', 'DejaVu Sans', sans-serif; text-anchor: start" x="312.3072" y="225.411853" transform="rotate(-0 312.3072 225.411853)">对策：判定器先于 agent，被评者不能改写  （第 3、10、16 篇）</text>
+   </g>
+   <g id="text_17">
+    <text style="fill: #2b3a4a; font: 700 20px 'STHeiti', 'DejaVu Sans', sans-serif; text-anchor: start" x="123.6096" y="163.784617" transform="rotate(-0 123.6096 163.784617)">4</text>
+   </g>
+   <g id="text_18">
+    <text style="fill: #2b3a4a; font: 700 12px 'STHeiti', 'DejaVu Sans', sans-serif; text-anchor: start" x="154.7136" y="161.137117" transform="rotate(-0 154.7136 161.137117)">别人给的凭证和记录</text>
+   </g>
+   <g id="text_19">
+    <text style="fill: #d9534f; font: 10px 'STHeiti', 'DejaVu Sans', sans-serif; text-anchor: start" x="334.4256" y="150.62539" transform="rotate(-0 334.4256 150.62539)">失效：被伪造；随口一句"可以了"当授权</text>
+   </g>
+   <g id="text_20">
+    <text style="fill: #1b8a6b; font: 10px 'STHeiti', 'DejaVu Sans', sans-serif; text-anchor: start" x="334.4256" y="170.430562" transform="rotate(-0 334.4256 170.430562)">对策：验证溯源和凭证，不信自述  （第 7、8、15 篇）</text>
+   </g>
+   <g id="text_21">
+    <text style="fill: #2b3a4a; font: 700 20px 'STHeiti', 'DejaVu Sans', sans-serif; text-anchor: start" x="145.728" y="108.89395" transform="rotate(-0 145.728 108.89395)">5</text>
+   </g>
+   <g id="text_22">
+    <text style="fill: #2b3a4a; font: 700 12px 'STHeiti', 'DejaVu Sans', sans-serif; text-anchor: start" x="176.832" y="106.24645" transform="rotate(-0 176.832 106.24645)">人和组织</text>
+   </g>
+   <g id="text_23">
+    <text style="fill: #d9534f; font: 10px 'STHeiti', 'DejaVu Sans', sans-serif; text-anchor: start" x="356.544" y="95.784724" transform="rotate(-0 356.544 95.784724)">失效：人不上报；审批只剩一个按钮</text>
+   </g>
+   <g id="text_24">
+    <text style="fill: #1b8a6b; font: 10px 'STHeiti', 'DejaVu Sans', sans-serif; text-anchor: start" x="356.544" y="115.539895" transform="rotate(-0 356.544 115.539895)">对策：按判据定自动化等级，管激励  （第 14、17 篇）</text>
+   </g>
+   <g id="text_25">
+    <text style="fill: #1b8a6b; font: 700 11.5px 'STHeiti', 'DejaVu Sans', sans-serif" transform="translate(664.477781 303.0128) rotate(-90)">把信任挪到更难伪造的地方</text>
+   </g>
+   <g id="text_26">
+    <text style="fill: #2b3a4a; font: 10px 'STHeiti', 'DejaVu Sans', sans-serif; text-anchor: start" x="24.768" y="63.851733" transform="rotate(-0 24.768 63.851733)">第三季把阶梯搬进物理世界：最难伪造的是物理本身，断了电，臂就停。</text>
+   </g>
+  </g>
+  <g id="text_27">
+   <text style="fill: #2b3a4a; font: 700 14px 'STHeiti', 'DejaVu Sans', sans-serif; text-anchor: start" x="14.4" y="20.534875" transform="rotate(-0 14.4 20.534875)">信任阶梯：agent 依赖的每一种反馈，都有自己的失效方式</text>
+  </g>
+  <g id="text_28">
+   <text style="fill: #64748b; font: 8.5px 'STHeiti', 'DejaVu Sans', sans-serif; text-anchor: end" x="705.6" y="439.903669" transform="rotate(-0 705.6 439.903669)">层次与失效取自导读；对策与篇号取自第 8、17 篇的季末小结和第二季新增各篇</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pc3d073d269">
+   <rect x="14.4" y="44.64" width="691.2" height="370.512"/>
+  </clipPath>
+ </defs>
+</svg>
