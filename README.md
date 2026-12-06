@@ -26,7 +26,7 @@
 | # | 类型 | 标题 | 平台 |
 | --- | --- | --- | --- |
 | 0 | 导读 | [Agent 怎么碰外部世界：系列导读](%E6%AD%A3%E6%96%87/%E7%AC%AC%E4%B8%80%E5%AD%A3/00-%E5%AF%BC%E8%AF%BB.md) | [掘金](https://juejin.cn/post/7715488465362272310) · [CSDN](https://blog.csdn.net/2501_94419964/article/details/171924722) |
-| 1 | 理论篇 | [表示比模型重要：同一个模型，换一种看法](%E6%AD%A3%E6%96%87/%E7%AC%AC%E4%B8%80%E5%AD%A3/01-%E8%A1%A8%E7%A4%BA%E6%AF%94%E6%A8%A1%E5%9E%8B%E9%87%8D%E8%A6%81.md) | [掘金](https://juejin.cn/post/7715703804096282665) |
+| 1 | 理论篇 | [表示比模型重要：同一个模型，换一种看法](%E6%AD%A3%E6%96%87/%E7%AC%AC%E4%B8%80%E5%AD%A3/01-%E8%A1%A8%E7%A4%BA%E6%AF%94%E6%A8%A1%E5%9E%8B%E9%87%8D%E8%A6%81.md) | [掘金](https://juejin.cn/post/7715703804096282665) · [CSDN](https://blog.csdn.net/2501_94419964/article/details/171929871) |
 | 2 | 实践篇 | [浏览器与 Web Agent：分数快追上人了，问题还在序列化器里](%E6%AD%A3%E6%96%87/%E7%AC%AC%E4%B8%80%E5%AD%A3/02-%E6%B5%8F%E8%A7%88%E5%99%A8%E4%B8%8EWebAgent.md) | [掘金](https://juejin.cn/post/7715759698444976171) |
 | 3 | 理论篇 | 先写判定器，再写 Agent（即将发布） | — |
 | 4 | 实践篇 | 自动化编排：从 cron 脚本到 durable agent 工作流（即将发布） | — |
