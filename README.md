@@ -33,7 +33,7 @@
 | 5 | 理论篇 | [安全只能写在执行层：注入治不好，只能让它够不着](%E6%AD%A3%E6%96%87/%E7%AC%AC%E4%B8%80%E5%AD%A3/05-%E5%AE%89%E5%85%A8%E5%8F%AA%E8%83%BD%E5%86%99%E5%9C%A8%E6%89%A7%E8%A1%8C%E5%B1%82.md) | [掘金](https://juejin.cn/post/7716179003086110758) · [CSDN](https://blog.csdn.net/2501_94419964/article/details/172028247) |
 | 6 | 实践篇 | [代码执行通道与沙箱：最便宜的通道，也是爆炸半径最大的通道](%E6%AD%A3%E6%96%87/%E7%AC%AC%E4%B8%80%E5%AD%A3/06-%E4%BB%A3%E7%A0%81%E6%89%A7%E8%A1%8C%E9%80%9A%E9%81%93%E4%B8%8E%E6%B2%99%E7%AE%B1.md) | [掘金](https://juejin.cn/post/7716471871487033359) · [CSDN](https://blog.csdn.net/2501_94419964/article/details/172092060) |
 | 7 | 理论篇 | [当 Agent 看不见真相：从"信观测"到"验声明"](%E6%AD%A3%E6%96%87/%E7%AC%AC%E4%B8%80%E5%AD%A3/07-%E5%BD%93Agent%E7%9C%8B%E4%B8%8D%E8%A7%81%E7%9C%9F%E7%9B%B8.md) | [掘金](https://juejin.cn/post/7716496227827859490) · [CSDN](https://blog.csdn.net/2501_94419964/article/details/172092172) |
-| 8 | 实践篇 | [工具协议：MCP / A2A 与身份——协议收敛了，契约还在各家手里](%E6%AD%A3%E6%96%87/%E7%AC%AC%E4%B8%80%E5%AD%A3/08-%E5%B7%A5%E5%85%B7%E5%8D%8F%E8%AE%AEMCP%E4%B8%8EA2A.md) | [掘金](https://juejin.cn/post/7716940570916634658) |
+| 8 | 实践篇 | [工具协议：MCP / A2A 与身份——协议收敛了，契约还在各家手里](%E6%AD%A3%E6%96%87/%E7%AC%AC%E4%B8%80%E5%AD%A3/08-%E5%B7%A5%E5%85%B7%E5%8D%8F%E8%AE%AEMCP%E4%B8%8EA2A.md) | [掘金](https://juejin.cn/post/7716940570916634658) · [CSDN](https://blog.csdn.net/2501_94419964/article/details/172156569) |
 
 ### 第二季：模型边界与二阶演化
 
