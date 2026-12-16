@@ -1,0 +1,317 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="576pt" height="302.4pt" viewBox="0 0 576 302.4" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-05T11:24:45.733279</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.9.4, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 302.4 
+L 576 302.4 
+L 576 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 115.2 250.992 
+L 558.72 250.992 
+L 558.72 45.36 
+L 115.2 45.36 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <path d="M 115.2 250.992 
+L 115.2 45.36 
+" clip-path="url(#pccbbf130c6)" style="fill: none; stroke: #cbd5e1; stroke-opacity: 0.7; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_2">
+      <defs>
+       <path id="m2457bcdc65" d="M 0 0 
+L 0 3.5 
+" style="stroke: #2b3a4a; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m2457bcdc65" x="115.2" y="250.992" style="fill: #2b3a4a; stroke: #2b3a4a; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="fill: #2b3a4a; font: 10px 'STHeiti', 'DejaVu Sans', sans-serif; text-anchor: middle" x="115.2" y="265.951375" transform="rotate(-0 115.2 265.951375)">40</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_3">
+      <path d="M 167.378824 250.992 
+L 167.378824 45.36 
+" clip-path="url(#pccbbf130c6)" style="fill: none; stroke: #cbd5e1; stroke-opacity: 0.7; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#m2457bcdc65" x="167.378824" y="250.992" style="fill: #2b3a4a; stroke: #2b3a4a; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="fill: #2b3a4a; font: 10px 'STHeiti', 'DejaVu Sans', sans-serif; text-anchor: middle" x="167.378824" y="265.951375" transform="rotate(-0 167.378824 265.951375)">50</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_5">
+      <path d="M 219.557647 250.992 
+L 219.557647 45.36 
+" clip-path="url(#pccbbf130c6)" style="fill: none; stroke: #cbd5e1; stroke-opacity: 0.7; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#m2457bcdc65" x="219.557647" y="250.992" style="fill: #2b3a4a; stroke: #2b3a4a; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="fill: #2b3a4a; font: 10px 'STHeiti', 'DejaVu Sans', sans-serif; text-anchor: middle" x="219.557647" y="265.951375" transform="rotate(-0 219.557647 265.951375)">60</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_7">
+      <path d="M 271.736471 250.992 
+L 271.736471 45.36 
+" clip-path="url(#pccbbf130c6)" style="fill: none; stroke: #cbd5e1; stroke-opacity: 0.7; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_8">
+      <g>
+       <use xlink:href="#m2457bcdc65" x="271.736471" y="250.992" style="fill: #2b3a4a; stroke: #2b3a4a; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="fill: #2b3a4a; font: 10px 'STHeiti', 'DejaVu Sans', sans-serif; text-anchor: middle" x="271.736471" y="265.951375" transform="rotate(-0 271.736471 265.951375)">70</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_9">
+      <path d="M 323.915294 250.992 
+L 323.915294 45.36 
+" clip-path="url(#pccbbf130c6)" style="fill: none; stroke: #cbd5e1; stroke-opacity: 0.7; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_10">
+      <g>
+       <use xlink:href="#m2457bcdc65" x="323.915294" y="250.992" style="fill: #2b3a4a; stroke: #2b3a4a; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="fill: #2b3a4a; font: 10px 'STHeiti', 'DejaVu Sans', sans-serif; text-anchor: middle" x="323.915294" y="265.951375" transform="rotate(-0 323.915294 265.951375)">80</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_11">
+      <path d="M 376.094118 250.992 
+L 376.094118 45.36 
+" clip-path="url(#pccbbf130c6)" style="fill: none; stroke: #cbd5e1; stroke-opacity: 0.7; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_12">
+      <g>
+       <use xlink:href="#m2457bcdc65" x="376.094118" y="250.992" style="fill: #2b3a4a; stroke: #2b3a4a; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <text style="fill: #2b3a4a; font: 10px 'STHeiti', 'DejaVu Sans', sans-serif; text-anchor: middle" x="376.094118" y="265.951375" transform="rotate(-0 376.094118 265.951375)">90</text>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_13">
+      <path d="M 428.272941 250.992 
+L 428.272941 45.36 
+" clip-path="url(#pccbbf130c6)" style="fill: none; stroke: #cbd5e1; stroke-opacity: 0.7; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_14">
+      <g>
+       <use xlink:href="#m2457bcdc65" x="428.272941" y="250.992" style="fill: #2b3a4a; stroke: #2b3a4a; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_7">
+      <text style="fill: #2b3a4a; font: 10px 'STHeiti', 'DejaVu Sans', sans-serif; text-anchor: middle" x="428.272941" y="265.951375" transform="rotate(-0 428.272941 265.951375)">100</text>
+     </g>
+    </g>
+    <g id="text_8">
+     <text style="fill: #2b3a4a; font: 10px 'STHeiti', 'DejaVu Sans', sans-serif; text-anchor: middle" x="336.96" y="279.412313" transform="rotate(-0 336.96 279.412313)">真实成功率的 95% 置信区间（%）；圆点是点估计</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_15">
+      <path d="M 115.2 83.916 
+L 558.72 83.916 
+" clip-path="url(#pccbbf130c6)" style="fill: none; stroke: #cbd5e1; stroke-opacity: 0.7; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_16">
+      <defs>
+       <path id="m3d130bde39" d="M 0 0 
+L -3.5 0 
+" style="stroke: #2b3a4a; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m3d130bde39" x="115.2" y="83.916" style="fill: #2b3a4a; stroke: #2b3a4a; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_9">
+      <text style="fill: #2b3a4a; font: 10px 'STHeiti', 'DejaVu Sans', sans-serif; text-anchor: end" x="108.2" y="87.911313" transform="rotate(-0 108.2 87.911313)">9/10 次成功</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_17">
+      <path d="M 115.2 148.176 
+L 558.72 148.176 
+" clip-path="url(#pccbbf130c6)" style="fill: none; stroke: #cbd5e1; stroke-opacity: 0.7; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_18">
+      <g>
+       <use xlink:href="#m3d130bde39" x="115.2" y="148.176" style="fill: #2b3a4a; stroke: #2b3a4a; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_10">
+      <text style="fill: #2b3a4a; font: 10px 'STHeiti', 'DejaVu Sans', sans-serif; text-anchor: end" x="108.2" y="152.171313" transform="rotate(-0 108.2 152.171313)">17/20 次成功</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_19">
+      <path d="M 115.2 212.436 
+L 558.72 212.436 
+" clip-path="url(#pccbbf130c6)" style="fill: none; stroke: #cbd5e1; stroke-opacity: 0.7; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_20">
+      <g>
+       <use xlink:href="#m3d130bde39" x="115.2" y="212.436" style="fill: #2b3a4a; stroke: #2b3a4a; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_11">
+      <text style="fill: #2b3a4a; font: 10px 'STHeiti', 'DejaVu Sans', sans-serif; text-anchor: end" x="108.2" y="216.431313" transform="rotate(-0 108.2 216.431313)">73/100 次成功</text>
+     </g>
+    </g>
+   </g>
+   <g id="line2d_21">
+    <path d="M 217.388894 83.916 
+L 418.945585 83.916 
+" clip-path="url(#pccbbf130c6)" style="fill: none; stroke: #d9534f; stroke-opacity: 0.85; stroke-width: 6"/>
+   </g>
+   <g id="line2d_22">
+    <path d="M 240.208306 148.176 
+L 400.948043 148.176 
+" clip-path="url(#pccbbf130c6)" style="fill: none; stroke: #e67e22; stroke-opacity: 0.85; stroke-width: 6"/>
+   </g>
+   <g id="line2d_23">
+    <path d="M 238.173485 212.436 
+L 327.727161 212.436 
+" clip-path="url(#pccbbf130c6)" style="fill: none; stroke: #1b8a6b; stroke-opacity: 0.85; stroke-width: 6"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 115.2 250.992 
+L 115.2 45.36 
+" style="fill: none; stroke: #2b3a4a; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 115.2 250.992 
+L 558.72 250.992 
+" style="fill: none; stroke: #2b3a4a; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_12">
+    <text style="fill: #d9534f; font: 700 10px 'STHeiti', 'DejaVu Sans', sans-serif; text-anchor: start" x="424.163468" y="76.2048" transform="rotate(-0 424.163468 76.2048)">[59.6%, 98.2%]</text>
+   </g>
+   <g id="text_13">
+    <text style="fill: #d9534f; font: 9.5px 'STHeiti', 'DejaVu Sans', sans-serif; text-anchor: start" x="424.163468" y="98.0532" transform="rotate(-0 424.163468 98.0532)">不可判定：和 60% 分不开</text>
+   </g>
+   <g id="text_14">
+    <text style="fill: #e67e22; font: 700 10px 'STHeiti', 'DejaVu Sans', sans-serif; text-anchor: start" x="406.165926" y="140.4648" transform="rotate(-0 406.165926 140.4648)">[64.0%, 94.8%]</text>
+   </g>
+   <g id="text_15">
+    <text style="fill: #e67e22; font: 9.5px 'STHeiti', 'DejaVu Sans', sans-serif; text-anchor: start" x="406.165926" y="162.3132" transform="rotate(-0 406.165926 162.3132)">勉强：够做排序</text>
+   </g>
+   <g id="text_16">
+    <text style="fill: #1b8a6b; font: 700 10px 'STHeiti', 'DejaVu Sans', sans-serif; text-anchor: start" x="332.945043" y="204.7248" transform="rotate(-0 332.945043 204.7248)">[63.6%, 80.7%]</text>
+   </g>
+   <g id="text_17">
+    <text style="fill: #1b8a6b; font: 9.5px 'STHeiti', 'DejaVu Sans', sans-serif; text-anchor: start" x="332.945043" y="226.5732" transform="rotate(-0 332.945043 226.5732)">可用：能报成功率</text>
+   </g>
+   <g id="PathCollection_1">
+    <defs>
+     <path id="mdf4a1cbdf5" d="M 0 4.1833 
+C 1.109424 4.1833 2.173559 3.742521 2.95804 2.95804 
+C 3.742521 2.173559 4.1833 1.109424 4.1833 0 
+C 4.1833 -1.109424 3.742521 -2.173559 2.95804 -2.95804 
+C 2.173559 -3.742521 1.109424 -4.1833 0 -4.1833 
+C -1.109424 -4.1833 -2.173559 -3.742521 -2.95804 -2.95804 
+C -3.742521 -2.173559 -4.1833 -1.109424 -4.1833 0 
+C -4.1833 1.109424 -3.742521 2.173559 -2.95804 2.95804 
+C -2.173559 3.742521 -1.109424 4.1833 0 4.1833 
+z
+" style="stroke: #d9534f; stroke-width: 2"/>
+    </defs>
+    <g clip-path="url(#pccbbf130c6)">
+     <use xlink:href="#mdf4a1cbdf5" x="376.094118" y="83.916" style="fill: #ffffff; stroke: #d9534f; stroke-width: 2"/>
+    </g>
+   </g>
+   <g id="PathCollection_2">
+    <defs>
+     <path id="m165882e97d" d="M 0 4.1833 
+C 1.109424 4.1833 2.173559 3.742521 2.95804 2.95804 
+C 3.742521 2.173559 4.1833 1.109424 4.1833 0 
+C 4.1833 -1.109424 3.742521 -2.173559 2.95804 -2.95804 
+C 2.173559 -3.742521 1.109424 -4.1833 0 -4.1833 
+C -1.109424 -4.1833 -2.173559 -3.742521 -2.95804 -2.95804 
+C -3.742521 -2.173559 -4.1833 -1.109424 -4.1833 0 
+C -4.1833 1.109424 -3.742521 2.173559 -2.95804 2.95804 
+C -2.173559 3.742521 -1.109424 4.1833 0 4.1833 
+z
+" style="stroke: #e67e22; stroke-width: 2"/>
+    </defs>
+    <g clip-path="url(#pccbbf130c6)">
+     <use xlink:href="#m165882e97d" x="350.004706" y="148.176" style="fill: #ffffff; stroke: #e67e22; stroke-width: 2"/>
+    </g>
+   </g>
+   <g id="PathCollection_3">
+    <defs>
+     <path id="m5ffa88c1d2" d="M 0 4.1833 
+C 1.109424 4.1833 2.173559 3.742521 2.95804 2.95804 
+C 3.742521 2.173559 4.1833 1.109424 4.1833 0 
+C 4.1833 -1.109424 3.742521 -2.173559 2.95804 -2.95804 
+C 2.173559 -3.742521 1.109424 -4.1833 0 -4.1833 
+C -1.109424 -4.1833 -2.173559 -3.742521 -2.95804 -2.95804 
+C -3.742521 -2.173559 -4.1833 -1.109424 -4.1833 0 
+C -4.1833 1.109424 -3.742521 2.173559 -2.95804 2.95804 
+C -2.173559 3.742521 -1.109424 4.1833 0 4.1833 
+z
+" style="stroke: #1b8a6b; stroke-width: 2"/>
+    </defs>
+    <g clip-path="url(#pccbbf130c6)">
+     <use xlink:href="#m5ffa88c1d2" x="287.390118" y="212.436" style="fill: #ffffff; stroke: #1b8a6b; stroke-width: 2"/>
+    </g>
+   </g>
+  </g>
+  <g id="text_18">
+   <text style="fill: #2b3a4a; font: 700 14px 'STHeiti', 'DejaVu Sans', sans-serif; text-anchor: start" x="11.52" y="17.429563" transform="rotate(-0 11.52 17.429563)">10 次 trial 测到的主要是噪声</text>
+  </g>
+  <g id="text_19">
+   <text style="fill: #64748b; font: 8.5px 'STHeiti', 'DejaVu Sans', sans-serif; text-anchor: end" x="564.48" y="297.631669" transform="rotate(-0 564.48 297.631669)">Wilson 95% 区间，z = 1.96；LeRobot v0.7.0 起评测输出直接给这个区间</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pccbbf130c6">
+   <rect x="115.2" y="45.36" width="443.52" height="205.632"/>
+  </clipPath>
+ </defs>
+</svg>
